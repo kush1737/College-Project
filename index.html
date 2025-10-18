@@ -1,0 +1,37 @@
+<html>
+<head>
+	<title>Multiplication</title>
+</head>
+<body>
+
+</body>
+<script>
+let f=parseFloat(prompt("Enter First Number:"));
+let s=parseFloat(prompt("Enter second Number:"));
+let operation=prompt("To Perform +,-,*,/");
+let result;
+
+if(operation==="+"){
+	result=f+s;
+}else if(operation==="-"){
+	result=f-s;
+}else if(operation==="*"){
+	result=f*s;
+}else if(operation==="/"){
+	if(s!==0){
+	     result=f/s;
+	}else{
+	    alert("Cannot be Divided")
+	}
+}else{
+	alert("Invalid input");
+}
+if(result.value===" "){
+	document.write("No Result is Generated Due to Wrong Input")
+}else{
+
+
+document.write("The Result is: "+ result);
+}
+</script>
+</html>
